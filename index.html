@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./image-slot.js"></script>
+  <style>
+    html, body { height: 100%; }
+    .screen { scroll-snap-align: start; }
+  </style>
+</helmet>
+
+<div style="height:100vh;overflow-y:scroll;scroll-snap-type:y mandatory;background:var(--color-bg);color:var(--color-text)">
+
+  <div style="position:fixed;top:28px;left:40px;z-index:20;font-family:var(--font-heading);font-weight:600;font-size:16px;letter-spacing:0.02em;mix-blend-mode:difference;color:#fff">Mary Beck</div>
+  <div style="position:fixed;top:50%;right:28px;transform:translateY(-50%);z-index:20;display:flex;flex-direction:column;gap:18px;align-items:flex-end">
+    <a href="#screen-hero" style="font-size:11px;letter-spacing:0.08em;color:var(--color-text);opacity:0.5" style-hover="opacity:1">01</a>
+    <a href="#screen-about" style="font-size:11px;letter-spacing:0.08em;color:var(--color-text);opacity:0.5" style-hover="opacity:1">02</a>
+    <a href="#screen-services" style="font-size:11px;letter-spacing:0.08em;color:var(--color-text);opacity:0.5" style-hover="opacity:1">03</a>
+    <a href="#screen-experience" style="font-size:11px;letter-spacing:0.08em;color:var(--color-text);opacity:0.5" style-hover="opacity:1">04</a>
+    <a href="#screen-skills" style="font-size:11px;letter-spacing:0.08em;color:var(--color-text);opacity:0.5" style-hover="opacity:1">05</a>
+    <a href="#screen-contact" style="font-size:11px;letter-spacing:0.08em;color:var(--color-text);opacity:0.5" style-hover="opacity:1">06</a>
+  </div>
+
+  <section id="screen-hero" class="screen" style="height:100vh;position:relative;overflow:hidden">
+    <div class="duotone" style="position:absolute;inset:0">
+      <image-slot id="hero-img" shape="rect" style="width:100%;height:100%" placeholder="Drop a hero photo" fit="cover"></image-slot>
+    </div>
+    <div style="position: absolute; inset: 0; background: url(&quot;./img_5705-mrwme90q-eb6n.jpeg&quot;) center / cover no-repeat"></div>
+    <div style="position:absolute;left:40px;right:40px;bottom:56px;color:#fff">
+      <h1 style="font-size:clamp(48px,9vw,140px);line-height:0.92;margin:0;letter-spacing:-0.02em">Need something<br>built or fixed?</h1>
+      <p style="font-size:18px;max-width:520px;margin-top:20px;opacity:0.9">Bug fixes, new features, small tools, dashboards, full apps. Freelance help for founders, small teams, and anyone building something.</p>
+    </div>
+  </section>
+
+  <section id="screen-about" class="screen" style="height:100vh;display:grid;grid-template-columns:1fr 1fr">
+    <div class="duotone" style="position:relative">
+      <image-slot id="about-img" shape="rect" style="width:100%;height:100%" placeholder="Drop a portrait or workspace photo" fit="cover"></image-slot>
+    </div>
+    <div style="display:flex;flex-direction:column;justify-content:center;padding:64px">
+      <h6 style="color:var(--color-accent-700);margin-bottom:var(--space-4)">About</h6>
+      <h2 style="font-size:clamp(28px,3.4vw,44px);max-width:480px;margin-bottom:24px">Full-stack curiosity, applied to whatever the job needs.</h2>
+      <p style="font-size:16px;max-width:440px;opacity:0.85">I'm an engineer who works across the full stack of a business's technical needs — building applications, automating manual processes, and turning raw data into tools people actually use. B.S. Information Systems &amp; Computer Science, San Diego State University.</p>
+    </div>
+  </section>
+
+  <section id="screen-services" class="screen" style="height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 0 64px; background-color: #cccccc">
+    <h6 style="color:var(--color-accent-700);margin-bottom:var(--space-6)">Services</h6>
+    <div>
+      <div style="display:flex;align-items:baseline;gap:28px;padding:20px 0;border-bottom:1px solid var(--color-divider)">
+        <span class="text-muted" style="font-family:var(--font-heading);font-size:16px">01</span>
+        <span style="font-family:var(--font-heading);font-weight:600;font-size:clamp(28px,4vw,54px);letter-spacing:-0.01em">Software &amp; Applications</span>
+      </div>
+      <div style="display:flex;align-items:baseline;gap:28px;padding:20px 0;border-bottom:1px solid var(--color-divider)">
+        <span class="text-muted" style="font-family:var(--font-heading);font-size:16px">02</span>
+        <span style="font-family:var(--font-heading);font-weight:600;font-size:clamp(28px,4vw,54px);letter-spacing:-0.01em">Workflow Automation</span>
+      </div>
+      <div style="display:flex;align-items:baseline;gap:28px;padding:20px 0;border-bottom:1px solid var(--color-divider)">
+        <span class="text-muted" style="font-family:var(--font-heading);font-size:16px">03</span>
+        <span style="font-family:var(--font-heading);font-weight:600;font-size:clamp(28px,4vw,54px);letter-spacing:-0.01em">Technical Consulting</span>
+      </div>
+      <div style="display:flex;align-items:baseline;gap:28px;padding:20px 0">
+        <span class="text-muted" style="font-family:var(--font-heading);font-size:16px">04</span>
+        <span style="font-family:var(--font-heading);font-weight:600;font-size:clamp(28px,4vw,54px);letter-spacing:-0.01em">Data &amp; Analytics</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="screen-experience" class="screen" style="height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 0 64px; background: url(&quot;./img_5710-mrwmidd2-ig9w.jpeg&quot;) center / cover no-repeat">
+    <h6 style="color:var(--color-accent-700);margin-bottom:var(--space-6)">Experience</h6>
+    <div>
+      <div style="display:grid;grid-template-columns:120px 1fr auto;align-items:baseline;gap:24px;padding:18px 0;border-bottom:1px solid var(--color-divider)">
+        <span class="text-muted" style="font-size:14px">2024—Present</span>
+        <span style="font-family:var(--font-heading);font-weight:600;font-size:clamp(20px,2.6vw,32px)">Data &amp; AI Engineer</span>
+        <span class="text-muted" style="font-size:14px">IBM · New York, NY</span>
+      </div>
+      <div style="display:grid;grid-template-columns:120px 1fr auto;align-items:baseline;gap:24px;padding:18px 0;border-bottom:1px solid var(--color-divider)">
+        <span class="text-muted" style="font-size:14px">2023—2024</span>
+        <span style="font-family:var(--font-heading);font-weight:600;font-size:clamp(20px,2.6vw,32px)">Data Scientist</span>
+        <span class="text-muted" style="font-size:14px">Northrop Grumman · San Diego, CA</span>
+      </div>
+      <div style="display:grid;grid-template-columns:120px 1fr auto;align-items:baseline;gap:24px;padding:18px 0;border-bottom:1px solid var(--color-divider)">
+        <span class="text-muted" style="font-size:14px">2022—2023</span>
+        <span style="font-family:var(--font-heading);font-weight:600;font-size:clamp(20px,2.6vw,32px)">Aerospace Engineering</span>
+        <span class="text-muted" style="font-size:14px">Northrop Grumman · San Diego, CA</span>
+      </div>
+      <div style="display:grid;grid-template-columns:120px 1fr auto;align-items:baseline;gap:24px;padding:18px 0">
+        <span class="text-muted" style="font-size:14px">2020—2022</span>
+        <span style="font-family:var(--font-heading);font-weight:600;font-size:clamp(20px,2.6vw,32px)">Web Developer</span>
+        <span class="text-muted" style="font-size:14px">San Diego, CA</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="screen-skills" class="screen" style="height:100vh;display:flex;flex-direction:column;justify-content:center;padding:0 64px">
+    <h6 style="color:var(--color-accent-700);margin-bottom:var(--space-6)">Skills</h6>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;max-width:820px;margin-bottom:48px">
+      <span class="tag tag-outline" style="font-size:14px;padding:8px 16px">Python</span>
+      <span class="tag tag-outline" style="font-size:14px;padding:8px 16px">Java</span>
+      <span class="tag tag-outline" style="font-size:14px;padding:8px 16px">SQL</span>
+      <span class="tag tag-outline" style="font-size:14px;padding:8px 16px">JavaScript</span>
+      <span class="tag tag-outline" style="font-size:14px;padding:8px 16px">HTML/CSS</span>
+      <span class="tag tag-outline" style="font-size:14px;padding:8px 16px">Machine Learning</span>
+      <span class="tag tag-outline" style="font-size:14px;padding:8px 16px">LLMs</span>
+      <span class="tag tag-outline" style="font-size:14px;padding:8px 16px">NumPy</span>
+      <span class="tag tag-outline" style="font-size:14px;padding:8px 16px">Pandas</span>
+      <span class="tag tag-outline" style="font-size:14px;padding:8px 16px">scikit-learn</span>
+      <span class="tag tag-outline" style="font-size:14px;padding:8px 16px">Azure</span>
+      <span class="tag tag-outline" style="font-size:14px;padding:8px 16px">GitHub</span>
+      <span class="tag tag-outline" style="font-size:14px;padding:8px 16px">Tableau</span>
+      <span class="tag tag-outline" style="font-size:14px;padding:8px 16px">Agile/Scrum</span>
+    </div>
+    <div class="text-muted" style="font-size:14px">B.S. Information Systems &amp; Computer Science — San Diego State University, 2020–2024</div>
+  </section>
+
+  <section id="screen-contact" class="screen" style="height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; background: url(&quot;./img_5706-mrwmg1p6-0un3.jpeg&quot;) center / cover no-repeat; color: var(--color-neutral-100); text-align: center">
+    <h6 style="color:var(--color-accent-300);margin-bottom:var(--space-4)">Contact</h6>
+    <h2 style="font-size:clamp(36px,5vw,72px);margin-bottom:40px">Let's work together.</h2>
+    <div style="display:flex;justify-content:center;gap:32px;flex-wrap:wrap;font-size:16px">
+      <a href="mailto:mary.beck.mgmt@gmail.com" style="color:var(--color-neutral-100)">mary.beck.mgmt@gmail.com</a>
+      <a href="tel:+14845136253" style="color:var(--color-neutral-100)">+1 484-513-6253</a>
+      <a href="https://www.linkedin.com/in/Mary02Beck" style="color:var(--color-neutral-100)" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/mary02beck" style="color:var(--color-neutral-100)" target="_blank" rel="noopener">GitHub</a>
+    </div>
+  </section>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>
